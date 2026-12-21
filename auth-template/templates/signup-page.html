@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vulnetra VAPT - Sign Up Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="auth-page-shell">
+  <div class="auth-container">
+    <div class="auth-card">
+      <div class="card-accent-bar"></div>
+      <div class="auth-card-body">
+        <span class="auth-kicker">Website Sign Up</span>
+        <h1 class="auth-title">Create your VAPT account</h1>
+
+        <form action="#signup-page" method="get">
+          <div class="form-field">
+            <label class="form-label" for="signup-name">Full Name</label>
+            <input class="form-input" type="text" id="signup-name" name="full_name" value="Sangara Narayani" placeholder="Enter your full name" required />
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="signup-email">Work Email Address</label>
+            <input class="form-input" type="email" id="signup-email" name="email" value="sangaranarayani2002@gmail.com" placeholder="name@company.com" required />
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="signup-password">Create Password</label>
+            <input class="form-input" type="password" id="signup-password" name="password" value="••••••••••••" placeholder="Min. 12 characters" required />
+          </div>
+
+          <label class="form-checkbox-label" style="margin: 10px 0 22px 0;">
+            <input type="checkbox" required />
+            <span>I agree to the Vulnetra VAPT Terms of Service, Responsible Disclosure Policy, and Privacy Policy.</span>
+          </label>
+
+          <label for="tab-two-factor-setup" class="btn btn-primary btn-full" style="cursor: pointer;">
+            Create VAPT Account &rarr;
+          </label>
+        </form>
+
+        <div style="margin-top: 18px; text-align: center; font-size: 13px; color: #64748b;">
+          <label for="tab-signup" class="link-orange" style="cursor: pointer;">&larr; Back to Sign Up Email</label>
+        </div>
+      </div>
+
+      <div class="auth-card-footer">
+        Already have a Vulnetra VAPT account?
+        <label for="tab-signin-page" class="link-orange" style="cursor: pointer; margin-left: 4px;">Sign in here</label>
+      </div>
+    </div>
+
+    <div class="page-copyright">
+      &copy; 2026 Vulnetra Inc. &middot; Cyber Security &amp; VAPT Assessment Platform
+    </div>
+  </div>
+</div>
+</body>
+</html>

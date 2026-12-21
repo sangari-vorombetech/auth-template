@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vulnetra VAPT - Setup Two-Factor Authentication</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="auth-page-shell">
+  <div class="auth-container wide">
+    <div class="auth-card">
+      <div class="card-accent-bar"></div>
+      <div class="auth-card-body">
+        <span class="auth-kicker">Two-Factor Security Setup</span>
+        <h1 class="auth-title">Setup Two-Factor Authentication</h1>
+        <p class="auth-description" style="margin-bottom: 22px;">
+          Enabling Two-Factor Authentication (2FA) enhances the security of your Vulnetra VAPT account.
+        </p>
+
+        <form action="#two-factor-setup" method="get">
+          <!-- Step 1: Google Authenticator + QR Code -->
+          <div class="setup-2fa-grid">
+            <div>
+              <div class="setup-step-header">
+                <span class="setup-step-num">1</span>
+                <span class="setup-step-title">Google Authenticator</span>
+              </div>
+              <p class="setup-step-desc">
+                Download and install Google Authenticator. Scan the QR code or copy the setup key:
+              </p>
+
+              <div class="form-field" style="margin-bottom: 14px;">
+                <input
+                  class="form-input"
+                  type="text"
+                  value="VULN-4K9M-8X2Q-7P3R"
+                  aria-label="Two-Factor Manual Setup Key"
+                  readonly
+                  style="font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 700; letter-spacing: 0.08em; background-color: #fff7ed; border-color: #fdba74; color: #0f172a;"
+                />
+              </div>
+
+              <!-- App Store & Google Play Download Badges -->
+              <div class="store-badges-row">
+                <a href="#app-store" class="store-badge" aria-label="Download on the App Store">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+                  </svg>
+                  <span class="store-badge-text">
+                    <span class="store-badge-sub">Download on the</span>
+                    <span class="store-badge-main">App Store</span>
+                  </span>
+                </a>
+
+                <a href="#google-play" class="store-badge" aria-label="Get it on Google Play">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M3 20.5v-17c0-.83.94-1.3 1.6-.8l14 8.5c.6.37.6 1.23 0 1.6l-14 8.5c-.66.5-1.6.03-1.6-.8z"/>
+                  </svg>
+                  <span class="store-badge-text">
+                    <span class="store-badge-sub">GET IT ON</span>
+                    <span class="store-badge-main">Google Play</span>
+                  </span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Column: Scannable SVG QR Code -->
+            <div class="qr-code-box" aria-label="Two-Factor Authentication QR Code">
+              <svg viewBox="0 0 29 29" width="148" height="148" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+                <rect width="29" height="29" fill="#ffffff" />
+                <!-- Top-Left Finder Pattern -->
+                <path d="M1 1h7v7h-7z M2 2v5h5v-5z M3 3h3v3h-3z" fill="#0f172a" fill-rule="evenodd" />
+                <!-- Top-Right Finder Pattern -->
+                <path d="M21 1h7v7h-7z M22 2v5h5v-5z M23 3h3v3h-3z" fill="#0f172a" fill-rule="evenodd" />
+                <!-- Bottom-Left Finder Pattern -->
+                <path d="M1 21h7v7h-7z M2 22v5h5v-5z M3 23h3v3h-3z" fill="#0f172a" fill-rule="evenodd" />
+                <!-- Data Modules -->
+                <path d="M10 1h2v2h-2z M14 1h1v3h-1z M17 1h2v1h-2z M10 4h1v2h-1z M12 3h2v2h-2z M16 3h3v2h-3z M10 7h3v1h-3z M15 6h2v2h-2z M18 7h2v2h-2z M1 10h2v2h-2z M5 10h3v1h-3z M9 9h2v3h-2z M13 9h2v2h-2z M17 10h3v2h-3z M22 10h2v2h-2z M26 10h2v3h-2z M2 13h3v2h-3z M7 12h2v3h-2z M11 13h2v2h-2z M15 12h2v3h-2z M20 13h3v1h-3z M24 12h2v2h-2z M1 16h2v3h-2z M4 16h2v2h-2z M8 16h3v2h-3z M13 16h2v2h-2z M17 15h2v3h-2z M21 15h2v2h-2z M25 15h3v2h-3z M3 19h2v1h-2z M6 18h2v2h-2z M10 19h3v2h-3z M15 19h2v2h-2z M19 18h3v2h-3z M23 18h2v3h-2z M26 19h2v2h-2z M10 22h2v2h-2z M14 22h3v1h-3z M19 22h2v2h-2z M22 21h3v2h-3z M26 22h2v2h-2z M9 25h3v3h-3z M14 24h2v4h-2z M18 25h2v3h-2z M21 25h3v2h-3z M25 25h3v3h-3z" fill="#0f172a" />
+                <!-- Center Vulnetra Orange Alignment Accent -->
+                <rect x="13" y="13" width="3" height="3" fill="#f97316" />
+              </svg>
+            </div>
+          </div>
+
+          <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 22px 0;" />
+
+          <!-- Step 2: Verification Code -->
+          <div class="setup-step-header">
+            <span class="setup-step-num">2</span>
+            <span class="setup-step-title">Verification Code</span>
+          </div>
+          <p class="setup-step-desc" style="margin-bottom: 12px;">
+            Enter the 6-digit verification code provided in the Google Authenticator app.
+          </p>
+
+          <div class="form-field" style="margin-bottom: 20px;">
+            <input
+              class="form-input"
+              type="text"
+              id="setup-2fa-code"
+              name="totp_code"
+              maxlength="6"
+              placeholder="Enter 6-digit code (e.g. 482916)"
+              style="font-family: 'JetBrains Mono', monospace; font-size: 16px; font-weight: 700; letter-spacing: 0.14em;"
+              required
+            />
+          </div>
+
+          <div style="display: flex; align-items: center; gap: 18px; flex-wrap: wrap;">
+            <label for="tab-welcome" class="btn btn-primary" style="cursor: pointer; padding: 12px 32px;">
+              Verify &amp; Enable 2FA &rarr;
+            </label>
+            <label for="tab-signup-page" class="link-orange" style="cursor: pointer; color: #64748b; text-decoration: underline;">
+              Cancel
+            </label>
+          </div>
+        </form>
+      </div>
+
+      <div class="auth-card-footer">
+        Already set up Google Authenticator?
+        <label for="tab-two-factor" class="link-orange" style="cursor: pointer; margin-left: 4px;">Go to Two-Factor Verify &rarr;</label>
+      </div>
+    </div>
+
+    <div class="page-copyright">
+      &copy; 2026 Vulnetra Inc. &middot; Cyber Security &amp; VAPT Assessment Platform
+    </div>
+  </div>
+</div>
+</body>
+</html>

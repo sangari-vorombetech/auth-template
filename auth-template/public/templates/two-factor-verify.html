@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vulnetra VAPT - Two-Factor Verification Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="auth-page-shell">
+  <div class="auth-container">
+    <div class="auth-card">
+      <div class="card-accent-bar"></div>
+      <div class="auth-card-body">
+        <span class="auth-kicker">Two-Factor Authentication</span>
+        <h1 class="auth-title">Two-Factor Verify</h1>
+        <p class="auth-description">
+          Enter the 6-digit security verification code from your authenticator app or sent to <strong>sangaranarayani2002@gmail.com</strong>.
+        </p>
+
+        <form action="#two-factor-verify" method="get">
+          <!-- 6-Digit 2FA Code Input Grid -->
+          <div style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 0 auto 20px auto;">
+            <input type="text" maxlength="1" value="4" aria-label="Digit 1" class="form-input" style="text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 22px; font-weight: 800; padding: 12px 0; border: 2px solid #f97316; background-color: #fff7ed; color: #0f172a;" required />
+            <input type="text" maxlength="1" value="8" aria-label="Digit 2" class="form-input" style="text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 22px; font-weight: 800; padding: 12px 0; border: 2px solid #f97316; background-color: #fff7ed; color: #0f172a;" required />
+            <input type="text" maxlength="1" value="2" aria-label="Digit 3" class="form-input" style="text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 22px; font-weight: 800; padding: 12px 0; border: 2px solid #f97316; background-color: #fff7ed; color: #0f172a;" required />
+            <input type="text" maxlength="1" value="9" aria-label="Digit 4" class="form-input" style="text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 22px; font-weight: 800; padding: 12px 0; border: 2px solid #f97316; background-color: #fff7ed; color: #0f172a;" required />
+            <input type="text" maxlength="1" value="1" aria-label="Digit 5" class="form-input" style="text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 22px; font-weight: 800; padding: 12px 0; border: 2px solid #f97316; background-color: #fff7ed; color: #0f172a;" required />
+            <input type="text" maxlength="1" value="6" aria-label="Digit 6" class="form-input" style="text-align: center; font-family: 'JetBrains Mono', monospace; font-size: 22px; font-weight: 800; padding: 12px 0; border: 2px solid #f97316; background-color: #fff7ed; color: #0f172a;" required />
+          </div>
+
+          <label class="form-checkbox-label" style="margin: 14px 0 22px 0;">
+            <input type="checkbox" />
+            <span>Trust this browser for 30 days so I don't have to verify each time</span>
+          </label>
+
+          <label for="tab-welcome" class="btn btn-primary btn-full" style="cursor: pointer;">
+            Verify &amp; Authenticate &rarr;
+          </label>
+        </form>
+
+        <div style="margin-top: 18px; text-align: center; font-size: 13px; color: #64748b; line-height: 1.8;">
+          <div>
+            Didn't receive the 6-digit code?
+            <label for="tab-otp-verification" class="link-orange" style="cursor: pointer; margin-left: 4px;">View OTP Verification Email &rarr;</label>
+          </div>
+          <div>
+            First time using 2FA?
+            <label for="tab-two-factor-setup" class="link-orange" style="cursor: pointer; margin-left: 4px;">Setup Two-Factor Authentication &rarr;</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="auth-card-footer">
+        Need to sign in with a different account?
+        <label for="tab-signin-page" class="link-orange" style="cursor: pointer; margin-left: 4px;">&larr; Back to Sign In Page</label>
+      </div>
+    </div>
+
+    <div class="page-copyright">
+      &copy; 2026 Vulnetra Inc. &middot; Cyber Security &amp; VAPT Assessment Platform
+    </div>
+  </div>
+</div>
+</body>
+</html>

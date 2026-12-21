@@ -1,0 +1,6 @@
+{
+  "name": "HTML & CSS Page Template Suite",
+  "description": "Complete collection of 9 responsive HTML5 and vanilla CSS page templates including Sign In, Sign Up, Welcome, Verification URL, Report Publish, Project Assignment, Certificate Issue, Credentials, and OTP Verification with live preview and code export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
